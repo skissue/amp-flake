@@ -22,9 +22,9 @@
           "hash": "sha256-57993DroryQPhdiuGQTwPba60MzktBRMxE1ubslRHng="
         },
         "aarch64-linux": {
-          "version": "0.0.1796587248-g270894",
+          "version": "0.0.1796616041-g6c715d",
           "platform": "linux-arm64",
-          "hash": "sha256-5wq5JScFx5lvEqulIIgcSarTV8A1UQJECJUUctfhOdY="
+          "hash": "sha256-fNmwNYiymOo7iCp4snPrNjeXtXt1yuPsS3YewGMObk0="
         }
       }
     }
