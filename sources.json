@@ -3,9 +3,9 @@
     "desktop": {
       "platforms": {
         "x86_64-linux": {
-          "version": "0.1.29945281",
+          "version": "0.1.29947682",
           "arch": "amd64",
-          "hash": "sha256-Ouo26K1LU5oifuMQEFCnuR2Qs68EV/4T+uBAmIaeUmg="
+          "hash": "sha256-RJ3Qg80Pphd0WYRdPnFJsdkoswgcG/qbBcNuQMO8oKw="
         },
         "aarch64-linux": {
           "version": "0.1.29945281",
