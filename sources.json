@@ -8,9 +8,9 @@
           "hash": "sha256-xp1PF+OLCkPWXm3S2U1oAPSuXdR6BdGIe9+LrY/bBGk="
         },
         "aarch64-linux": {
-          "version": "0.1.29963521",
+          "version": "0.1.29965081",
           "arch": "arm64",
-          "hash": "sha256-pJhOIeteuj4xuHJTKlDLUmLvo62i6iznZPOkW4rdO1g="
+          "hash": "sha256-uM8nnP+mM2SXN3VDBJI4cYN01zWn6HPu12wQ3nqLE0s="
         }
       }
     },
