@@ -17,9 +17,9 @@
     "cli": {
       "platforms": {
         "x86_64-linux": {
-          "version": "0.0.1798689656-g46c18b",
+          "version": "0.0.1798732842-gfcbaad",
           "platform": "linux-x64-baseline",
-          "hash": "sha256-ILvUG+j8zqcIBtyJ+u854EItErG37+PAtwmyMaM/rZQ="
+          "hash": "sha256-y/yVOdt1BIg2clSAqdbRtaYN26yXwy+XjRGfiW2FriU="
         },
         "aarch64-linux": {
           "version": "0.0.1798689656-g46c18b",
